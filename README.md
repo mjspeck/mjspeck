@@ -14,3 +14,5 @@ Seattle, WA · [mattspeck.com](https://www.mattspeck.com)
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mjspeck/mjspeck/output/github-snake.svg">
   <img alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/mjspeck/mjspeck/output/github-snake.svg">
 </picture>
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=mjspeck&theme=0)](https://git-wrapped.com/profiles/mjspeck)

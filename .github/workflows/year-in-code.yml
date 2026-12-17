@@ -1,4 +1,4 @@
-name: Update git-wrapped card
+name: Update Year in Code card
 
 on:
   schedule:
@@ -8,28 +8,29 @@ on:
 permissions:
   contents: write
 
-concurrency: git-wrapped
+concurrency: year-in-code
 
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7
+      # Keeps the checkout's credentials: the last step pushes the README and archive.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: mjspeck/git-wrapped@v1
+      - uses: mjspeck/year-in-code@v1
         with:
           token: ${{ secrets.GIT_WRAPPED_TOKEN }}
           theme: teal
           timezone: America/Los_Angeles
-          output: dist/git-wrapped.png
+          output: dist/year-in-code.png
           readme: README.md
-          image-url: https://raw.githubusercontent.com/${{ github.repository }}/git-wrapped/git-wrapped.png
+          image-url: https://raw.githubusercontent.com/${{ github.repository }}/year-in-code/year-in-code.png
 
-      - name: Publish the current card to the git-wrapped branch
-        uses: crazy-max/ghaction-github-pages@v5
+      - name: Publish the current card to the year-in-code branch
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
-          target_branch: git-wrapped
+          target_branch: year-in-code
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -41,5 +42,5 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update git-wrapped README block"
+          git commit -m "Update Year in Code README block"
           git push

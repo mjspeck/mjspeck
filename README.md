@@ -15,6 +15,6 @@ Seattle, WA · [mattspeck.com](https://www.mattspeck.com)
   <img alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/mjspeck/mjspeck/output/github-snake.svg">
 </picture>
 
-<!-- git-wrapped:start year=2026 -->
-<img alt="My 2026 on GitHub" src="https://raw.githubusercontent.com/mjspeck/mjspeck/git-wrapped/git-wrapped.png">
-<!-- git-wrapped:end -->
+<!-- year-in-code:start year=2026 -->
+<img alt="My 2026 on GitHub" src="https://raw.githubusercontent.com/mjspeck/mjspeck/year-in-code/year-in-code.png">
+<!-- year-in-code:end -->
